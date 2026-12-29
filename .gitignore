@@ -1,0 +1,15 @@
+# Notebook checkpoints and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Generated project data
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local environments
+.venv/
+.env
+.env.*
