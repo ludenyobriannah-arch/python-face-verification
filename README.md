@@ -52,3 +52,10 @@ Use the organized copies for demonstrations. Before distributing any notebooks, 
 ## Feedback & Collaboration
 
 Suggestions, technical feedback, and opportunities to collaborate are welcome. Feel free to open an issue to discuss improvements.
+
+## Responsible Technology & Data Privacy
+
+- Use synthetic or anonymized data for testing.
+- Obtain consent before processing facial images.
+- Avoid storing sensitive personal information.
+- Document technical limitations and security considerations.
