@@ -1,57 +1,43 @@
-# 🔐 Python Face Verification System
+# Briannah Ludenyo | Technology Portfolio
 
-A Python computer vision project that compares two facial images and determines whether they are likely to contain the same person.
+Information Systems • IT Support & Service Analytics • Python
 
-## 📌 About the Project
+This portfolio demonstrates practical database, reporting, troubleshooting, and computer-vision concepts through two independent educational projects.
 
-I created this project to learn Python and explore how facial verification systems work.
+## Featured projects
 
-The application allows a user to upload two images, detects the faces, compares their facial features, and returns one of three results:
+| Project | Focus | Tools |
+| --- | --- | --- |
+| [IT Help Desk Ticketing & Service Analytics](projects/help-desk-ticket-analytics/README.md) | Relational database design, incident reporting, backlog and SLA analysis, visualizations | SQL, SQLite, Python, pandas, Matplotlib |
+| [Python Face Verification](projects/face-verification/README.md) | Two-image comparison, face embeddings, error handling, decision thresholds | Python, DeepFace, ArcFace, RetinaFace, Google Colab |
 
-- ✅ Likely Match
-- ⚠️ Uncertain
-- ❌ Likely Not a Match
+### Help desk analytics — sample results
 
-## 🛠️ Technologies Used
+| Metric | Demo result |
+| --- | ---: |
+| Tickets analyzed | 40 |
+| Resolved | 29 (72.5%) |
+| Open or in progress | 11 |
+| Resolved within illustrative SLA | 27 of 29 (93.1%) |
+| Average resolution time, resolved tickets | 2.62 hours |
 
-- Python
-- DeepFace
-- ArcFace
-- RetinaFace
-- Google Colab
-- GitHub
+These figures describe a fixed simulated dataset, not a live employer's performance. The project provides a repeatable notebook, six related tables, SQL reports and eight CSV exports.
 
-## ✨ Features
+### Face verification — demo scope
 
-- Upload two images for comparison
-- Automatic face detection
-- Facial feature comparison
-- Similarity distance calculation
-- Custom verification thresholds
-- Error handling for unclear images
+The notebook compares two user-uploaded images using cosine distance and illustrative match/review/non-match cutoffs. It includes input handling and boundary checks. It is an educational demonstration, not a validated biometric authentication system.
 
-## 🧠 What I Learned
+## How to explore
 
-While testing the project, I discovered that the original model could produce false-positive matches.
+1. Open a project README in the featured-projects table.
+2. Follow its instructions to open the notebook and run the cells.
+3. Review the queries, decision rules, results and documented limitations.
 
-I improved the program by examining facial-distance scores and implementing more conservative decision thresholds.
+Each project folder is self-contained so it can be moved into a separate repository later.
 
-This project helped me learn about:
+## Original work
 
-- Python libraries
-- Computer vision
-- Facial verification
-- Machine learning models
-- Decision thresholds
-- False positives
-- Debugging
+The original notebooks remain in the repository root with their existing Git history. The reorganized project folders contain separate, output-cleared copies for review. The original files are not required to run the new copies.
 
-## 🚀 Running the Project
+Use the organized copies for demonstrations. Before distributing any notebooks, review saved outputs for personal images, file identifiers, or other private information.
 
-The project was developed using Google Colab.
-
-Open `Face_Verification_System.ipynb` and run the notebook cells to test the application.
-
-## ⚠️ Disclaimer
-
-This project was created for educational and portfolio purposes. Facial verification systems can make mistakes and should not be used as the sole basis for high-stakes identity decisions.
